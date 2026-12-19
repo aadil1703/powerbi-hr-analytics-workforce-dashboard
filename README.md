@@ -1,4 +1,4 @@
-::: {align="center"}
+<p align="center">
 # Accenture -- Workforce Intelligence Dashboard
 
 ### End-to-end HR analytics and workforce insights built with Microsoft Power BI
@@ -11,7 +11,7 @@ interactive analytics.
 BI](https://img.shields.io/badge/Tool-Power%20BI-F2C811?logo=powerbi&logoColor=black)](https://www.microsoft.com/power-platform/products/power-bi)
 [![Analytics](https://img.shields.io/badge/Focus-HR%20%26%20People%20Analytics-6C4CE3)](#)
 [![Project](https://img.shields.io/badge/Type-Portfolio%20Project-253858)](#)
-:::
+</p>
 
 ------------------------------------------------------------------------
 
@@ -120,7 +120,7 @@ Salary versus performance by job level. - Total compensation by
 department and job level.
 
 ![Compensation and Rewards
-Dashboard](assets/compensation_and_rewards.png)
+Dashboard](assets/compensations_and_rewards.png)
 
 ## 🧰 Tools & Techniques
 
@@ -213,7 +213,7 @@ Computer Applications & Information Technology Student \| Aspiring AI/ML
 
 ------------------------------------------------------------------------
 
-::: {align="center"}
+<p align="center">
 **If you found this project useful, consider giving the repository a
 ⭐**
-:::
+</p>
